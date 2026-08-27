@@ -1,0 +1,9 @@
+NEWS TOPIC EXTRACTION REPORT
+
+Reconstruction Error: 0.14744195615489714
+
+Topic 1: world, warming, trends, tournaments, threats
+Topic 2: technology, systems, suffers, stock, sports
+Topic 3: sector, recognition, protection, millions, matches
+Topic 4: markets, market, machine, learning, intelligence
+Topic 5: influence, improves, image, healthcare, growth
